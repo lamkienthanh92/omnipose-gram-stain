@@ -43,11 +43,11 @@ To deploy a change:
    python -c "import omnipose.core as c; print('bact_phase_affinity' in c.C1_MODELS)"
    ```
 
-   and check that the running Space reports config fingerprint `299de6de355f`.
+   and check that the running Space reports config fingerprint `cb040e374115`.
 
 The Space's direct URL — the one the front end calls — is of the form
 `https://<owner>-<space>.hf.space`, not the `huggingface.co/spaces/...` page
-URL. For this project: `https://thanhlk-omnipose-gram-stain.hf.space`.
+URL. For this project: `https://thanhlk-omniposevlu.hf.space`.
 
 **Do not keep research data in the Space repository.** Ground-truth masks,
 image archives and result spreadsheets are uploaded through the forms at
@@ -81,7 +81,7 @@ exist* after a build that otherwise succeeded.
 Set one environment variable in **Site configuration → Environment variables**:
 
 ```
-VITE_API_URL = https://thanhlk-omnipose-gram-stain.hf.space
+VITE_API_URL = https://thanhlk-omniposevlu.hf.space
 ```
 
 Vite inlines `import.meta.env.VITE_API_URL` at build time, so this is not read
@@ -103,7 +103,7 @@ citable snapshot. They are not substitutes: a reviewer needs a DOI that cannot
 change, and a maintainer needs a history that can.
 
 For a new version, open the existing record
-via the concept DOI <https://doi.org/10.5281/zenodo.NEWDOI>, which always
+via the concept DOI <https://doi.org/10.5281/zenodo.25178807>, which always
 resolves to the newest version, and choose **New version**. The
 concept DOI stays the same and resolves to the newest version; each version
 also gets its own DOI. Do not create a fresh record — that would mint an

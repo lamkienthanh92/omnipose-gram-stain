@@ -6,7 +6,7 @@
 #
 # VITE_API_URL must be set in the Netlify UI (Site configuration -> Environment
 # variables) to the Space's direct URL, for example
-#   https://thanhlk-omnipose-gram-stain.hf.space
+#   https://thanhlk-omniposevlu.hf.space
 # It is read at build time, so changing it requires a redeploy.
 
 [build]

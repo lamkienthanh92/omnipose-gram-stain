@@ -64,7 +64,7 @@ produced this way and checked against re-runs.
 ## Checking the configuration in use
 
 The running service reports a configuration fingerprint. Config `2026-10a` is
-`299de6de355f`. Any spreadsheet whose provenance sheet shows a different
+`cb040e374115`. Any spreadsheet whose provenance sheet shows a different
 fingerprint was produced under different parameters, and its lengths and areas
 should not be pooled with current data without checking which calibration it
 used.

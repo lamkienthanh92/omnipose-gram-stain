@@ -15,7 +15,7 @@ classifier.
 - `SV3` (30) — cell morphometry and Gram-phenotype labels
 
 > **Status.** Revision-stage version, config `2026-10a`, fingerprint
-> `299de6de355f`. This version replaces the pixel size transferred from the 5×
+> `cb040e374115`. This version replaces the pixel size transferred from the 5×
 > objective with one read directly off the camera's own scale bar at 100×
 > (0.031847 µm/px against 0.040 µm/px). Every length in an earlier export is
 > 25.6% too large and every area 57.8% too large. See
@@ -154,9 +154,9 @@ biochemical measurements, and nothing in this repository measures peptidoglycan.
 
 ## Data and citation
 
-Data deposit: <https://doi.org/10.5281/zenodo.NEWDOI> — the concept DOI, which always resolves to the current version. These results are configuration 2026-10a, fingerprint 299de6de355f.
+Data deposit: <https://doi.org/10.5281/zenodo.25178807> — the concept DOI, which always resolves to the current version. These results are configuration 2026-10a, fingerprint cb040e374115.
 
-Browser interface: <https://omnipose-gram-stain.netlify.app> · analysis service: <https://thanhlk-omnipose-gram-stain.hf.space>
+Browser interface: <https://omniposevlu.netlify.app> · analysis service: <https://thanhlk-omniposevlu.hf.space>
 
 Cite via [CITATION.cff](CITATION.cff).
 

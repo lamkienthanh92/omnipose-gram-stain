@@ -9,8 +9,8 @@ abstract: >-
 type: software
 license: MIT
 repository-code: "https://github.com/lamkienthanh92/omnipose-gram-stain"
-doi: "10.5281/zenodo.NEWDOI"
-url: "https://doi.org/10.5281/zenodo.NEWDOI"
+doi: "10.5281/zenodo.25178807"
+url: "https://doi.org/10.5281/zenodo.25178807"
 version: "2026-10a"
 date-released: "2026-12-11"
 authors:

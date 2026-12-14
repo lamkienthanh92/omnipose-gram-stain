@@ -14,7 +14,7 @@ FastAPI backend for automated analysis of bright-field Gram-stained
 micrographs: Omnipose segmentation (`bact_phase_affinity`), 90
 quantitative descriptors per image, and a five-criterion per-cell
 Gram-phenotype classifier. Deployed as a Hugging Face Space using the
-Docker SDK. Configuration: `classifier_config.json`, version `2026-10a`.
+Docker SDK. Configuration: `classifier_config.json`, version `2026-10a`, fingerprint `cb040e374115`.
 
 ## Endpoints
 
